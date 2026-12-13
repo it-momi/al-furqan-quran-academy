@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al-Furqan Quran Academy | Online Qur’an Learning</title>
+<meta name="claude:search" content="Website for Al-Furqan Quran Academy, an online one-to-one Qur’an academy. Pages cover courses (Nazrah, Hifdh, Hadith), monthly fees in PKR, how enrolment works, teachers and languages, a parent FAQ and a free trial class request with WhatsApp. Deep green, gold and cream design with Islamic geometric style.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#faf6ec;--surface:#fffdf7;--ink:#1c2b24;--muted:#52635a;--green:#0f4d3a;--green2:#136b50;--gold:#a8791f;--line:#e6dec8;--on-green:#f7f1de}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a15;--surface:#12251d;--ink:#efe9d6;--muted:#a9b8ae;--green:#1a7a5a;--green2:#22906b;--gold:#d4a94a;--line:#25392f;--on-green:#fbf6e4}}
+:root[data-theme="dark"]{--bg:#0c1a15;--surface:#12251d;--ink:#efe9d6;--muted:#a9b8ae;--green:#1a7a5a;--green2:#22906b;--gold:#d4a94a;--line:#25392f;--on-green:#fbf6e4}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+h1,h2,h3{font-family:Amiri,Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{background:#072d21;color:#e8d9a8;text-align:center;font-size:.82rem;padding:7px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1080px;margin:0 auto}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--green)}
+.brand b{font-family:Amiri,Georgia,serif;font-size:1.3rem;line-height:1}
+.brand small{display:block;font-size:.6rem;letter-spacing:.28em;font-weight:600;color:var(--muted)}
+nav{display:flex;align-items:center;gap:18px}
+nav a{text-decoration:none;font-size:.9rem;color:var(--muted)}
+nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:var(--on-green);padding:12px 24px;border-radius:999px;text-decoration:none;font:600 1rem Inter,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--green2)}
+nav .btn{padding:8px 18px;font-size:.88rem;color:var(--on-green)}
+.hero{background:radial-gradient(circle at 80% 40%,#1b7a59 0,#0f4d3a 45%,#072d21 100%);color:var(--on-green);padding:72px 0}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.eyebrow{color:#e8c46a;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:clamp(2.4rem,6vw,3.9rem);margin:.25em 0 .35em}
+.hero h1 span{background:linear-gradient(90deg,#f6dc8a,#d9aa42);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.1rem;opacity:.93;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn{background:#e8c46a;color:#18332a}
+.hero .btn:hover{background:#f6dc8a}
+.hero .btn.g{background:transparent;color:var(--on-green);border:1.5px solid #e8c46a}
+.art{display:grid;place-items:center}
+.facts{background:var(--surface);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;padding-top:18px;padding-bottom:18px}
+.facts div{font-size:.9rem;color:var(--muted);padding:4px 8px}
+.facts b{display:block;color:var(--green);font-size:.98rem}
+section{padding:68px 0}
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+.kicker{color:var(--gold);font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);color:var(--green)}
+.lead{color:var(--muted);max-width:680px}
+.grid{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:22px}
+section.alt .card{background:var(--bg)}
+.card h3{font-size:1.4rem;color:var(--green)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.ar{font-family:Amiri,serif;color:var(--gold);font-size:1.2rem;display:block;margin-bottom:2px}
+.steps{display:grid;gap:14px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));counter-reset:s}
+.step{counter-increment:s;padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.step::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:var(--on-green);font-weight:600;margin-bottom:10px}
+.step b{display:block}.step span{color:var(--muted);font-size:.92rem}
+.price{font:700 2.1rem Amiri,Georgia,serif;color:var(--green);margin:6px 0 0!important}
+.price small{font:500 .9rem Inter,sans-serif;color:var(--muted)}
+.split{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:start}
+ul.ticks{list-style:none;padding:0;margin:14px 0 0}
+ul.ticks li{padding-left:28px;position:relative;margin-bottom:10px}
+ul.ticks li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--green)}
+details p{margin:10px 0 0;color:var(--muted)}
+label{display:block;font-weight:500;font-size:.9rem;margin:14px 0 4px}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.formbox{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px}
+#out{display:none;margin-top:18px;padding:16px;border-radius:12px;background:var(--bg);border:1px dashed var(--gold);white-space:pre-wrap;font-size:.92rem}
+.note{font-size:.86rem;color:var(--muted);margin-top:12px}
+.contact{display:grid;gap:10px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.contact a{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-decoration:none}
+.contact b{display:block;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+footer{background:#072d21;color:#e8d9a8;padding:40px 0 32px;text-align:center}
+footer .t{font-family:Amiri,serif;font-size:1.5rem;color:#e8c46a;margin:8px 0 0}
+footer p{margin:6px 0;font-size:.88rem}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;background:#1f9d55;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:.92rem}
+@media(max-width:760px){.hero{padding:48px 0}.hero .wrap{grid-template-columns:1fr}.art{display:none}nav a.h{display:none}section{padding:48px 0}}
+
+.cb{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:15;background:var(--green);color:var(--on-green);border:0;border-radius:999px;padding:12px 18px;font:600 .92rem Inter,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cw{position:fixed;right:16px;bottom:calc(128px + env(safe-area-inset-bottom,0px));z-index:16;width:min(380px,calc(100vw - 32px));height:min(500px,calc(100vh - 230px));background:var(--surface);border:1px solid var(--line);border-radius:18px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.28)}
+.cw.open{display:flex}
+.ch{background:#0f4d3a;color:#f7f1de;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.ch small{display:block;font-weight:400;opacity:.8;font-size:.76rem}
+.ch button{background:none;border:0;color:#f7f1de;font-size:1.3rem;cursor:pointer}
+#cm{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:9px 13px;border-radius:14px;font-size:.9rem;line-height:1.5;white-space:pre-wrap}
+.m.b{background:var(--bg);border:1px solid var(--line);align-self:flex-start}
+.m.u{background:var(--green);color:var(--on-green);align-self:flex-end}
+.qr{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}
+.qr button{background:var(--bg);border:1px solid var(--gold);color:var(--ink);border-radius:999px;padding:5px 12px;font:500 .8rem Inter,sans-serif;cursor:pointer}
+.cf{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.cf input{flex:1}
+.cf button{background:var(--green);color:var(--on-green);border:0;border-radius:10px;padding:0 16px;font:600 .9rem Inter,sans-serif;cursor:pointer}
+.cl{display:block;text-align:center;padding:8px;font-size:.82rem;font-weight:600;background:#1f9d55;color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="fqGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8a"/><stop offset=".5" stop-color="#d9aa42"/><stop offset="1" stop-color="#a97a22"/></linearGradient>
+<linearGradient id="fqGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f8a66"/><stop offset="1" stop-color="#0a3a2b"/></linearGradient>
+<symbol id="fq" viewBox="0 0 120 120"><g fill="url(#fqGold)"><polygon points="20,20 100,20 100,100 20,100"/><polygon points="60,3.4 116.6,60 60,116.6 3.4,60"/></g><g fill="url(#fqGreen)" transform="translate(60 60) scale(.9) translate(-60 -60)"><polygon points="20,20 100,20 100,100 20,100"/><polygon points="60,3.4 116.6,60 60,116.6 3.4,60"/></g><g fill="none" stroke="#e8c46a" stroke-width=".9" opacity=".8" transform="translate(60 60) scale(.74) translate(-60 -60)"><polygon points="20,20 100,20 100,100 20,100"/><polygon points="60,3.4 116.6,60 60,116.6 3.4,60"/></g><path d="M60 27C67 36 69 43 60 50 51 43 53 36 60 27Z" fill="#f6dc8a"/><g stroke="#f6dc8a" stroke-width="1.6" stroke-linecap="round"><line x1="44" y1="40" x2="48" y2="43"/><line x1="76" y1="40" x2="72" y2="43"/><line x1="40" y1="50" x2="45" y2="51"/><line x1="80" y1="50" x2="75" y2="51"/></g><path d="M60 60C53 55 45 54 37 56L37 82C45 80 53 81 60 86Z" fill="#faf6ec"/><path d="M60 60C67 55 75 54 83 56L83 82C75 80 67 81 60 86Z" fill="#efe6cc"/></symbol>
+</defs></svg>
+
+<div class="top">Free trial class available · Lessons in English and Urdu</div>
+<header><div class="nav">
+<a class="brand" href="#top"><svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><use href="#fq" width="120" height="120"/></svg><span><b>Al-Furqan</b><small>QURAN ACADEMY</small></span></a>
+<nav><a class="h" href="#courses">Courses</a><a class="h" href="#fees">Fees</a><a class="h" href="#how">How it works</a><a class="h" href="#faq">FAQ</a><a class="h" href="#contact">Contact</a><a class="btn" href="#trial">Free Trial</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Online Qur’an learning for children and adults</div>
+<h1>A thoughtful path to <span>learning the Qur’an</span></h1>
+<p>Personalised one-to-one online lessons with patient, respectful teachers. Build confident recitation and a lasting habit of Qur’anic learning, from the comfort of home.</p>
+<div class="cta"><a class="btn" href="#trial">Book a Free Trial Class</a><a class="btn g" href="#courses">View Courses</a></div>
+</div>
+<div class="art"><svg width="300" height="300" viewBox="0 0 120 120" role="img" aria-label="Al-Furqan Quran Academy emblem"><use href="#fq" width="120" height="120"/></svg></div>
+</div></div>
+
+<div class="facts"><div class="wrap">
+<div><b>One-to-one lessons</b>Individual attention for every learner</div>
+<div><b>Male teachers</b>Respectful, patient guidance</div>
+<div><b>Children and adults</b>Beginners to focused study</div>
+<div><b>Free trial first</b>No commitment to begin</div>
+</div></div>
+
+<section id="about"><div class="wrap split">
+<div>
+<div class="kicker">About the Academy</div>
+<h2>Quality Qur’an learning, made accessible</h2>
+<p class="lead">Al-Furqan Quran Academy helps learners build a confident, consistent and meaningful connection with the Qur’an. We serve families in Saudi Arabia and the United Arab Emirates, and welcome students from other international communities.</p>
+<p class="lead">Our mission is to support children and adults in reading the Qur’an, improving their recitation and developing a lasting habit of learning, with clear goals and a supportive relationship between teachers, students and families.</p>
+</div>
+<div class="grid" style="margin-top:0;grid-template-columns:1fr 1fr">
+<div class="card"><h3>Qur’an-centred</h3><p>Recitation and learning at the heart of our work.</p></div>
+<div class="card"><h3>Personal</h3><p>Every learner has their own starting point and pace.</p></div>
+<div class="card"><h3>Respectful</h3><p>A patient, considerate environment for all ages.</p></div>
+<div class="card"><h3>Consistent</h3><p>Regular lessons, revision and practice.</p></div>
+</div></div></section>
+
+<section id="courses" class="alt"><div class="wrap">
+<div class="kicker">Courses</div><h2>Learning areas for every level</h2>
+<p class="lead">Placement and lesson plans are agreed after a short initial assessment.</p>
+<div class="grid">
+<div class="card"><span class="ar">ناظرہ</span><h3>Qur’an Nazrah</h3><p>Guided reading with correct letter recognition, pronunciation and fluency.</p></div>
+
+<div class="card"><span class="ar">حفظ</span><h3>Hifdh al-Qur’an</h3><p>Structured memorisation with revision routines and regular practice.</p></div>
+<div class="card"><span class="ar">حديث</span><h3>Hadith</h3><p>Introductory study of selected Hadith, suited to the learner’s level.</p></div>
+
+</div></div></section>
+
+<section id="fees"><div class="wrap">
+<div class="kicker">Fees</div><h2>Clear, transparent fees</h2>
+<p class="lead">Your first class is a free trial. Fees are charged per course, per month, and shared before you enrol.</p>
+<div class="grid" style="max-width:960px">
+<div class="card"><span class="ar">ناظرہ</span><h3>Qur’an Nazrah</h3><p class="price">PKR 9,000 <small>per month</small></p><p style="margin-top:6px">40-minute classes</p></div>
+<div class="card"><span class="ar">حفظ</span><h3>Hifdh al-Qur’an</h3><p class="price">PKR 15,000 <small>per month</small></p><p style="margin-top:6px">1-hour classes</p></div>
+<div class="card"><span class="ar">حديث</span><h3>Hadith</h3><p class="price">PKR 7,000 <small>per month</small></p><p style="margin-top:6px">30-minute classes</p></div>
+</div>
+<p class="note">Payment is made through JazzCash, and account details are shared at enrolment.</p>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap">
+<div class="kicker">How It Works</div><h2>From enquiry to regular lessons</h2>
+<div class="steps">
+<div class="step"><b>Enquire</b><span>Share the learner’s age, location and preferred course.</span></div>
+<div class="step"><b>Discuss</b><span>Talk through current level, goals and timings.</span></div>
+<div class="step"><b>Free trial</b><span>Experience our teaching approach, subject to availability.</span></div>
+<div class="step"><b>Confirm</b><span>Agree the teacher, timetable, fee and enrolment details.</span></div>
+<div class="step"><b>Begin</b><span>Start regular lessons with periodic review of goals.</span></div>
+</div>
+<p class="note">You need a suitable internet connection and a device with audio. Platform and class-link details are confirmed before lessons begin.</p>
+</div></section>
+
+<section><div class="wrap split">
+<div>
+<div class="kicker">Teachers &amp; Languages</div><h2>Teaching that fits your family</h2>
+<p class="lead">Our lessons are taught by male teachers. Teacher allocation is subject to availability and confirmation.</p>
+<p class="lead">Lessons and communication are planned in <b>English and Urdu</b>. Please confirm language suitability for your chosen course.</p>
+</div>
+<div class="card"><h3>Who we serve</h3>
+<ul class="ticks"><li>Children beginning Qur’an reading</li><li>Adults who wish to start or improve their reading</li><li>Learners interested in a structured Hifdh routine</li><li>Families in Saudi Arabia, the UAE and beyond</li></ul></div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap" style="max-width:800px">
+<div class="kicker">FAQ</div><h2>Questions parents ask</h2>
+<details><summary>Is the trial class really free?</summary><p>Yes. Request a free trial class to meet the teacher and see the lesson format, subject to scheduling availability.</p></details>
+<details><summary>What do we need for online lessons?</summary><p>A stable internet connection and a device with audio. The platform and class link are confirmed with you before lessons begin.</p></details>
+<details><summary>Who will teach the classes?</summary><p>Lessons are taught by male teachers. The teacher is confirmed with you at enrolment.</p></details>
+<details><summary>Do you teach adults as well as children?</summary><p>Yes. We teach beginners and learners of all ages, children and adults.</p></details>
+<details><summary>How long is each class?</summary><p>Qur’an Nazrah classes are 40 minutes, Hadith classes are 30 minutes and Hifdh al-Qur’an classes are 1 hour.</p></details>
+<details><summary>How are fees charged?</summary><p>Fees are per course, per month. Payment is made through JazzCash, and details are confirmed at enrolment.</p></details>
+</div></section>
+
+<section id="trial"><div class="wrap split">
+<div>
+<div class="kicker">Free Trial Class</div><h2>Book your free trial class</h2>
+<p class="lead">Tell us a little about the learner. We will prepare your message, and you can send it to us on WhatsApp in one tap.</p>
+</div>
+<div class="formbox">
+<div id="f">
+<label for="n">Learner’s name</label><input id="n" autocomplete="off">
+<label for="a">Age</label><input id="a" inputmode="numeric">
+<label for="l">Country</label><select id="l"><option>Saudi Arabia</option><option>United Arab Emirates</option><option>Pakistan</option><option>United Kingdom</option><option>Other</option></select>
+<label for="c">Preferred course</label><select id="c"><option>Qur’an Nazrah</option><option>Hifdh al-Qur’an</option><option>Hadith</option></select>
+
+<label for="g">Language</label><select id="g"><option>English</option><option>Urdu</option></select>
+<label for="m">Preferred timings (optional)</label><textarea id="m" rows="2"></textarea>
+<p style="margin-top:18px"><button class="btn" type="button" id="go">Prepare my enquiry</button></p>
+</div>
+<div id="out" role="status"></div>
+<p class="note" id="cp" style="display:none">Message copied. <a class="btn" id="wa2" target="_blank" rel="noopener" href="#" style="margin-left:8px;padding:8px 16px;font-size:.88rem;color:var(--on-green)">Send on WhatsApp</a></p>
+</div></div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+<div class="kicker">Contact</div><h2>Get in touch</h2>
+<p class="lead">For course information, teacher availability and free trial arrangements, contact the academy directly.</p>
+<div class="contact">
+<a href="https://wa.me/923233404171" target="_blank" rel="noopener"><b>WhatsApp</b>+92 323 3404171</a>
+<a href="mailto:Momu.ibrahim66@gmail.com"><b>Email</b>Momu.ibrahim66@gmail.com</a>
+<a href="https://www.instagram.com/Mohammadi2k26" target="_blank" rel="noopener"><b>Instagram</b>@Mohammadi2k26</a>
+</div>
+<p class="note">Course availability, fees, schedules and teacher assignments are confirmed by the academy before enrolment. No accreditation or regulatory approval is claimed.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<svg width="64" height="64" viewBox="0 0 120 120" aria-hidden="true"><use href="#fq" width="120" height="120"/></svg>
+<p class="t">Al-Furqan Quran Academy</p>
+<p>A thoughtful path to learning the Qur’an.</p>
+<p style="opacity:.7">© 2026 Al-Furqan Quran Academy. All rights reserved.</p>
+</div></footer>
+<button class="cb" id="cbtn" type="button">Chat with us</button>
+<div class="cw" id="cw" role="dialog" aria-label="Chat with Al-Furqan assistant">
+<div class="ch"><div>Al-Furqan Assistant<small>Ask about courses, fees and free trial</small></div><button type="button" id="cx" aria-label="Close chat">×</button></div>
+<div id="cm" aria-live="polite"></div>
+<div class="qr" id="qr"><button type="button">What are the fees?</button><button type="button">Book a free trial</button><button type="button">How long are classes?</button><button type="button">How do I pay?</button></div>
+<div class="cf"><input id="ci" placeholder="Type your question…" autocomplete="off" aria-label="Your message"><button type="button" id="cs">Send</button></div>
+<a class="cl" id="cl" target="_blank" rel="noopener" href="https://wa.me/923233404171">Continue on WhatsApp</a>
+</div>
+<a class="wa" href="https://wa.me/923233404171" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+document.getElementById('go').addEventListener('click',function(){
+var v=function(i){return document.getElementById(i).value.trim()};
+var txt='Assalamu alaikum. I would like to book a free trial class at Al-Furqan Quran Academy.\n\nLearner: '+(v('n')||'—')+'\nAge: '+(v('a')||'—')+'\nCountry: '+v('l')+'\nCourse: '+v('c')+'\nLanguage: '+v('g')+'\nPreferred timings: '+(v('m')||'—');
+var o=document.getElementById('out');o.textContent=txt;o.style.display='block';
+document.getElementById('cp').style.display='block';
+document.getElementById('wa2').href='https://wa.me/923233404171?text='+encodeURIComponent(txt);
+try{navigator.clipboard.writeText(txt)}catch(e){}
+});
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var SYS="You are the Al-Furqan Quran Academy sales assistant on its website. Be warm, respectful and brief (under 70 words, plain text, no markdown or lists). Reply in the visitor's language (English or Urdu, Roman Urdu if they write it). Goal: understand the learner (age, level, course interest, country), recommend the right course, state its fee, invite them to book the free trial class, and suggest continuing on WhatsApp. Ask at most one question per reply. Never pressure. Use only the facts below; if unsure, say the team will confirm on WhatsApp. Never invent teacher names, qualifications, discounts, certificates or results.\nFACTS: Online one-to-one lessons for children and adults in English and Urdu. Male teachers. Free trial class, subject to availability. Courses: Qur'an Nazrah PKR 9,000 per month, 40-minute classes; Hifdh al-Qur'an PKR 15,000 per month, 1-hour classes; Hadith PKR 7,000 per month, 30-minute classes. Fees are per course, per month, paid through JazzCash; account details shared at enrolment. Learners need internet and a device with audio. Students from Pakistan, Saudi Arabia, UAE, UK and elsewhere. Class days and timings are confirmed with the team on WhatsApp. Contact: WhatsApp +92 323 3404171, email Momu.ibrahim66@gmail.com, Instagram @Mohammadi2k26. No accreditation is claimed.";
+var C=[[/fee|price|cost|charge|rate|paisa|rupee|pkr/i,"Qur'an Nazrah is PKR 9,000 per month (40-minute classes), Hifdh al-Qur'an is PKR 15,000 per month (1-hour classes) and Hadith is PKR 7,000 per month (30-minute classes). Your first class is a free trial."],[/trial|book|demo|start|join|enrol/i,"Your first class is free. Tell us the learner's age, country and course, and message us on WhatsApp to arrange a time."],[/long|minute|hour|duration|time|day|schedule/i,"Nazrah classes are 40 minutes, Hadith 30 minutes and Hifdh 1 hour. Days and timings are confirmed with you on WhatsApp."],[/pay|jazz|account|transfer/i,"Payment is through JazzCash. Account details are shared when you enrol."],[/teacher|male|female|qualif/i,"Lessons are taught by male teachers, one-to-one online."],[/language|urdu|english/i,"Lessons are in English and Urdu."]];
+var msgs=[],busy=false,sample=null,box=$('cm');
+function add(r,t){var d=document.createElement('div');d.className='m '+r;d.textContent=t;box.appendChild(d);box.scrollTop=box.scrollHeight;return d}
+function canned(t){for(var i=0;i<C.length;i++){if(C[i][0].test(t))return C[i][1]}return "Please message us on WhatsApp and our team will answer you directly."}
+function wa(){var u=msgs.filter(function(m){return m.role==='user'}).map(function(m){return m.content}).join(' | ').slice(0,500);$('cl').href='https://wa.me/923233404171?text='+encodeURIComponent("Assalamu alaikum. I chatted with your website assistant and would like a free trial class. "+u)}
+async function send(t){
+t=(t||'').trim();if(!t||busy)return;busy=true;$('ci').value='';add('u',t);msgs.push({role:'user',content:t});wa();
+var b=add('b','…'),out='';
+try{
+if(!sample&&typeof claude!=='undefined'&&claude.use){try{sample=await claude.use('sample')}catch(e){sample=null}}
+if(!sample)throw new Error('none');
+var h=msgs.slice(-8).map(function(m){return(m.role==='user'?'Visitor: ':'Assistant: ')+m.content}).join('\n');
+var r=await sample(SYS+'\n\nChat so far:\n'+h+'\nAssistant:',{cache:false,modelTier:'quick',onText:function(x){b.textContent=x.text;box.scrollTop=box.scrollHeight}});
+out=(r&&r.text)||'';if(!out)throw new Error('empty');b.textContent=out;
+}catch(e){out=canned(t);b.textContent=out}
+msgs.push({role:'assistant',content:out});busy=false}
+add('b',"Assalamu alaikum! I'm the Al-Furqan assistant. Ask me about courses, fees or booking a free trial class.");
+$('cbtn').addEventListener('click',function(){$('cw').classList.toggle('open')});
+$('cx').addEventListener('click',function(){$('cw').classList.remove('open')});
+$('cs').addEventListener('click',function(){send($('ci').value)});
+$('ci').addEventListener('keydown',function(e){if(e.key==='Enter')send($('ci').value)});
+Array.prototype.forEach.call($('qr').children,function(b){b.addEventListener('click',function(){send(b.textContent)})});
+})();
+</script>
+</body>
+</html>

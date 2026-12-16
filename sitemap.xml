@@ -1,6 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://alfurqanacademy.live/</loc>
-  </url>
+  <url><loc>https://alfurqanacademy.live/</loc></url>
+  <url><loc>https://alfurqanacademy.live/about/</loc></url>
+  <url><loc>https://alfurqanacademy.live/teachers/</loc></url>
+  <url><loc>https://alfurqanacademy.live/pricing/</loc></url>
+  <url><loc>https://alfurqanacademy.live/free-trial/</loc></url>
+  <url><loc>https://alfurqanacademy.live/contact/</loc></url>
+  <url><loc>https://alfurqanacademy.live/courses/quran-reading/</loc></url>
+  <url><loc>https://alfurqanacademy.live/courses/quran-memorization/</loc></url>
+  <url><loc>https://alfurqanacademy.live/courses/hadith/</loc></url>
 </urlset>

@@ -1,0 +1,11 @@
+/: H1=1; title=Online Quran Academy for Kids & Adults | Al-Furqan; description=True
+/about/: H1=1; title=About Al-Furqan Quran Academy | Online Quran Education; description=True
+/courses/quran-reading/: H1=1; title=Online Quran Reading & Tajweed Classes | Al-Furqan; description=True
+/courses/quran-memorization/: H1=1; title=Online Quran Memorisation (Hifdh) Classes | Al-Furqan; description=True
+/courses/hadith/: H1=1; title=Online Hadith Classes for Kids and Adults | Al-Furqan; description=True
+/teachers/: H1=1; title=Online Quran Teachers | Male & Female Tutors | Al-Furqan; description=True
+/pricing/: H1=1; title=Online Quran Classes Fees & Pricing | Al-Furqan Quran Academy; description=True
+/free-trial/: H1=1; title=Book a Free Online Quran Trial Class | Al-Furqan Quran Academy; description=True
+/contact/: H1=1; title=Contact Us | Online Quran Classes | Al-Furqan Quran Academy; description=True
+/blog/: H1=1; title=Quran Learning Blog | Al-Furqan Quran Academy; description=True
+Draft only. Blog articles, favicon, verification file, browser testing and schema semantic validation pending.

@@ -1,0 +1,12 @@
+/about/ static checks PASS
+/blog/ static checks PASS
+/contact/ static checks PASS
+/courses/hadith/ static checks PASS
+/courses/quran-memorization/ static checks PASS
+/courses/quran-reading/ static checks PASS
+/free-trial/ static checks PASS
+/ static checks PASS
+/pricing/ static checks PASS
+/teachers/ static checks PASS
+Browser testing blocked by environment policy; not verified.
+Pending: actual favicon, live WhatsApp delivery, Lighthouse, schema semantic validation, blog articles, deployment. Preserve existing favicon and verification file. Back up repository first.
